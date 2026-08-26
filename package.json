@@ -1,0 +1,17 @@
+{
+  "name": "demo-vulnerable-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Intentionally vulnerable fixture app used to demo the verified dependency-upgrade agent. Do not use in production.",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "lodash": "4.17.15",
+    "minimist": "1.2.5",
+    "tar": "6.1.0",
+    "node-fetch": "2.6.0"
+  }
+}
